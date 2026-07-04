@@ -1,0 +1,40 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsc -b && node dist/index.js",
+    "build": "tsc -b"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@prisma/config": "^7.8.0",
+    "@types/node": "^22.19.21",
+    "prisma": "^7.8.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@deepgram/sdk": "^3.13.0",
+    "@google/genai": "^2.9.0",
+    "@prisma/adapter-pg": "^7.8.0",
+    "@prisma/client": "^7.8.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/pg": "^8.20.0",
+    "@types/ws": "^8.18.1",
+    "axios": "^1.18.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.0.3",
+    "express": "^5.2.1",
+    "hpagent": "^1.2.0",
+    "https-proxy-agent": "^7.0.6",
+    "ws": "^8.21.0",
+    "zod": "^4.4.3",
+    "zod-to-json-schema": "^3.25.2"
+  }
+}
